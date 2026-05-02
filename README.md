@@ -1,0 +1,2 @@
+# build-sot
+getting ready..
